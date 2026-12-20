@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Abdulla Al Amin Shihab, Software Engineering Undergraduate" width="100%"/>
+<img src="shihab-engineer-profile/shihab-engineer/assets/header.svg" alt="Abdulla Al Amin Shihab, Software Engineering Undergraduate" width="100%"/>
 
-<img src="assets/roles.svg" alt="I build clean, fast and responsive websites. I design modern and user-friendly interfaces." width="100%"/>
+<img src="shihab-engineer-profile/shihab-engineer/assets/roles.svg" alt="I build clean, fast and responsive websites. I design modern and user-friendly interfaces." width="100%"/>
 
 [![Email](https://img.shields.io/badge/Email-abdullashihab580%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullashihab580@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Md%20Abdulla%20Al%20Amin%20Shihab-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-abdulla-al-amin-shihab-9b82a0354/)
@@ -18,7 +18,7 @@
 
 ## 👋 About Me
 
-<img src="assets/stats.svg" alt="4 remote internships, 5+ projects, 5.00 GPA in SSC and HSC, NASA Space Apps Problem Solver" width="100%"/>
+<img src="shihab-engineer-profile/shihab-engineer/assets/stats.svg" alt="4 remote internships, 5+ projects, 5.00 GPA in SSC and HSC, NASA Space Apps Problem Solver" width="100%"/>
 
 <br/>
 
@@ -52,7 +52,7 @@ Alongside my studies I work with international teams as a remote intern, volunte
 <div align="center">
 
 <a href="https://abdulla-al-amin-shihab.netlify.app/">
-  <img src="assets/portfolio-btn.svg" alt="Visit my portfolio" width="360"/>
+  <img src="shihab-engineer-profile/shihab-engineer/assets/portfolio-btn.svg" alt="Visit my portfolio" width="360"/>
 </a>
 
 </div>
@@ -82,7 +82,7 @@ Alongside my studies I work with international teams as a remote intern, volunte
 
 ## 🛠️ Tech Stack
 
-<img src="assets/skills.svg" alt="Skills" width="100%"/>
+<img src="shihab-engineer-profile/shihab-engineer/assets/skills.svg" alt="Skills" width="100%"/>
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -229,6 +229,6 @@ I am open to **internships, junior web development roles and collaboration** on 
 [![Email Me](https://img.shields.io/badge/Email%20Me-2C9AA0?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullashihab580@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-abdulla-al-amin-shihab-9b82a0354/)
 
-<img src="assets/footer.svg" alt="Thanks for visiting" width="100%"/>
+<img src="shihab-engineer-profile/shihab-engineer/assets/footer.svg" alt="Thanks for visiting" width="100%"/>
 
 </div>
