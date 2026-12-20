@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="76" viewBox="0 0 440 76" role="img" aria-label="Visit my portfolio">
+<defs><linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#0f6f76"/><stop offset="1" stop-color="#2c9aa0"/></linearGradient><clipPath id="p"><rect x="4" y="4" width="432" height="60" rx="30"/></clipPath>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<style>text{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}.sw{animation:sw 3.2s ease-in-out infinite}@keyframes sw{from{transform:translateX(-140px) skewX(-20deg)}60%,to{transform:translateX(520px) skewX(-20deg)}}.ar{animation:ar 1.2s ease-in-out infinite}@keyframes ar{50%{transform:translateX(7px)}}.pl{animation:pl 2.4s ease-in-out infinite}@keyframes pl{50%{opacity:.55}}</style>
+<rect class="pl" x="4" y="10" width="432" height="60" rx="30" fill="#2c9aa0" opacity=".25"/>
+<rect x="4" y="4" width="432" height="60" rx="30" fill="url(#b)"/>
+<g clip-path="url(#p)"><rect class="sw" x="0" y="0" width="90" height="70" fill="url(#sh)"/></g>
+<text x="205" y="43" text-anchor="middle" font-size="25" font-weight="700" fill="#fff">Visit My Portfolio</text>
+<text class="ar" x="338" y="44" font-size="28" font-weight="700" fill="#ffb84d">&#8594;</text></svg>

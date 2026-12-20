@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img" aria-label="Thanks for visiting">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2c9aa0"/><stop offset="1" stop-color="#0f2027"/></linearGradient><clipPath id="c"><rect width="1000" height="120" rx="18"/></clipPath></defs>
+<style>.w1{animation:w1 10s linear infinite}.w2{animation:w2 15s linear infinite}@keyframes w1{to{transform:translateX(-500px)}}@keyframes w2{from{transform:translateX(-500px)}to{transform:translateX(0)}}text{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}</style>
+<g clip-path="url(#c)"><rect width="1000" height="120" fill="url(#g)"/>
+<g class="w2"><path d="M0 40 q125 -30 250 0 t250 0 t250 0 t250 0 t250 0 t250 0 t250 0 t250 0 V130 H0 Z" fill="#fff" opacity=".07"/></g>
+<g class="w1"><path d="M0 56 q125 -24 250 0 t250 0 t250 0 t250 0 t250 0 t250 0 t250 0 t250 0 V130 H0 Z" fill="#fff" opacity=".12"/></g>
+<text x="500" y="86" text-anchor="middle" font-size="20" font-weight="600" fill="#fff" letter-spacing="1">Thanks for visiting. Let's build something great together.</text></g></svg>
