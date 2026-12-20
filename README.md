@@ -18,7 +18,7 @@
 
 ## 👋 About Me
 
-<img src="shihab-engineer-profile/shihab-engineer/assets/stats.svg" alt="4 remote internships, 5+ projects, 5.00 GPA in SSC and HSC, NASA Space Apps Problem Solver" width="100%"/>
+<img src="shihab-engineer-profile/shihab-engineer/assets/stats.svg" alt="4 remote internships, 5+ projects, 3.25 CGPA in B.Sc, NASA Space Apps Problem Solver" width="100%"/>
 
 <br/>
 
