@@ -1,18 +1,173 @@
-# 💫 About Me:
-I’m currently working on<br>CampusNova – a Student Collaboration Hub & various software engineering projects<br><br>👯 I’m looking to collaborate on<br>Web development, software engineering & student projects<br><br>🤝 I’m looking for help with<br>Improving my programming skills and building real-world software projects<br><br>🌱 I’m currently learning<br>Java, JavaScript, Web Development & Software Engineering<br><br>💬 Ask me about<br>C, C++, Java, Data Structures, Web Development & Software Projects<br><br>⚡ Fun fact<br>I enjoy photography, exploring new places, and running long distances
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c9aa0&height=220&section=header&text=Abdulla%20Al%20Amin%20Shihab&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Undergraduate%20%7C%20Web%20Developer%20%26%20UI%20Designer&descSize=17&descAlignY=58&animation=fadeIn" alt="header" width="100%"/>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/abdullaalamin.shihab.5/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/md-abdulla-al-amin-shihab-9b82a0354/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abdullashihab580@gmail.com) 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=2C9AA0&center=true&vCenter=true&width=640&lines=I+build+clean%2C+fast+and+responsive+websites;I+design+modern+and+user-friendly+interfaces;Software+Engineering+%40+Daffodil+International+University;Open+to+internships+and+IT+roles" alt="Typing intro"/>
+</a>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Datadog](https://img.shields.io/badge/datadog-%23632CA6.svg?style=for-the-badge&logo=datadog&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Glitch](https://img.shields.io/badge/glitch-%233333FF.svg?style=for-the-badge&logo=glitch&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=shihab-engineer&theme=monokai&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=shihab-engineer&theme=monokai&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=shihab-engineer&theme=monokai&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<br/>
+
+[![Email](https://img.shields.io/badge/Email-abdullashihab580%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullashihab580@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Md%20Abdulla%20Al%20Amin%20Shihab-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME)
+[![Location](https://img.shields.io/badge/Savar%2C%20Dhaka-Bangladesh-2C9AA0?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+
+![Profile views](https://komarev.com/ghpvc/?username=shihab-engineer&label=Profile%20Views&color=2c9aa0&style=flat-square)
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=shihab-engineer&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👋 About Me
+
+I am a **BSc Software Engineering student at Daffodil International University (DIU)** with a strong focus on **web development and UI design**. I enjoy turning real business and campus problems into clean, responsive and easy-to-use products, from idea and wireframe to a deployed website.
+
+Alongside my studies I work as a remote intern with international teams, volunteer in campus communities, and compete in programming and tech events. I am looking to grow in an **IT / web development role** where I can build useful software and keep learning.
+
+```text
+🎓 Studying      →  BSc in Software Engineering, DIU (expected June 2028)
+💻 Focus         →  Web Development, Responsive UI, UX Design
+🌱 Learning      →  Java, Web Developer tools, Software Engineering practices
+🚀 Currently     →  CampusNova Student Collaboration Hub
+📍 Based in      →  Savar, Dhaka, Bangladesh
+```
+
+<div align="center">
+
+<a href="https://abdulla-al-amin-shihab.netlify.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=2C9AA0&center=true&vCenter=true&width=560&height=50&lines=%F0%9F%9A%80+Welcome+to+my+Portfolio;%E2%9C%A8+See+my+projects+and+designs;%F0%9F%91%89+Click+to+explore+now" alt="Visit my portfolio"/>
+</a>
+
+<a href="https://abdulla-al-amin-shihab.netlify.app/">
+  <img src="https://img.shields.io/badge/%F0%9F%8C%90%20VISIT%20MY%20PORTFOLIO-Shihab%20%E2%80%94%20Software%20Engineer-2C9AA0?style=for-the-badge&logo=netlify&logoColor=white&labelColor=0f2027" alt="Portfolio button"/>
+</a>
+
+</div>
+
+---
+
+## 🛠️ Tech Stack
+
+**Web & Design**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,figma,netlify&perline=8" alt="Web and design"/>
+</p>
+
+**Programming & Database**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,mysql&perline=8" alt="Languages and database"/>
+</p>
+
+**Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,idea,arduino&perline=8" alt="Tools"/>
+</p>
+
+| Area | Skills |
+| :-- | :-- |
+| 🌐 **Web Development** | HTML, CSS, JavaScript, Responsive Design, Netlify Deployment |
+| 🎨 **Design** | Clean and modern UI, Mobile-first layouts, Figma |
+| 🗄️ **Database** | MySQL, SQL |
+| 🧠 **Core CS** | Data Structures & Algorithms, OOP, Structured Programming |
+| 📐 **Software Engineering** | SDLC, Requirements Analysis, SRS, UML & System Modeling |
+| 🔧 **Tools** | Git, GitHub, XAMPP, IntelliJ IDEA, Linux / Command Line |
+| 📊 **Data & Research** | Data Collection, Web Scraping, Data Mining, Lead Generation |
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 CampusNova</h3>
+      <b>Student Collaboration Hub</b><br/><br/>
+      A centralized workspace that connects students, faculty, university admin, industry partners and clubs. Includes skill-matched team formation, verified resource sharing, real-time event and hackathon updates, internship job board and role-based access control.<br/><br/>
+      <a href="https://github.com/shihab-engineer/CampusNoba"><img src="https://img.shields.io/badge/Source%20Code-181717?style=flat-square&logo=github"/></a>
+      <a href="https://drive.google.com/file/d/1b5QP1DhoLAkCm2jsbMf_YQZU1AdqIh-A/view?usp=drive_link"><img src="https://img.shields.io/badge/Project%20File-4285F4?style=flat-square&logo=googledrive&logoColor=white"/></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🥄 PG Brand Premium</h3>
+      <b>Business Website (Client Project)</b><br/><br/>
+      Designed, developed and deployed a modern, responsive business website that presents the brand, products and information clearly on desktop and mobile. Built to the client's requirements and deployed on Netlify.<br/><br/>
+      <a href="https://github.com/shihab-engineer/PG-Brand"><img src="https://img.shields.io/badge/Source%20Code-181717?style=flat-square&logo=github"/></a>
+      <img src="https://img.shields.io/badge/Deployed%20on-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏥 Clinic Appointment Management System</h3>
+      <b>Booking and scheduling platform</b><br/><br/>
+      Replaces manual records and phone bookings with a digital system that prevents double bookings and reduces waiting time. Separate patient and admin roles, validation and saved records, with a clean animated hospital-themed interface.<br/><br/>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌱 Smart Seed Sowing Robot</h3>
+      <b>IoT and Embedded Systems</b><br/><br/>
+      WiFi-controlled smart agriculture robot using ESP8266, motor driver and servo mechanism for automated seed dispensing. Published as a research paper on ResearchGate.<br/><br/>
+      <img src="https://img.shields.io/badge/ESP8266-000000?style=flat-square&logo=espressif&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Embedded%20C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 💼 Experience
+
+| Role | Organization | Period |
+| :-- | :-- | :-- |
+| **IT Intern** | Youth School for Social Entrepreneurs (YSSE), Dhaka | Oct 2026 – Present |
+| **App Development Intern** | CodeAlpha, India (Remote) | Oct 2026 – Present |
+| **Human Resources Officer (Intern)** | GAO Tek Inc., USA (Remote) | Oct 2026 – Present |
+| **Ambassador & Social Media Marketing Intern** | International MUN (Remote) | Oct 2026 – Present |
+| **Campus Ambassador** | Robo Tech Valley | Completed Aug 2026 |
+
+---
+
+## 🏆 Achievements
+
+- 🚀 **Galactic Problem Solver**, NASA Space Apps Challenge 2026 (Team APEXASTRALIS)
+- 🥇 **Best Campus Ambassador Award**, Robo Tech Valley (Aug 2026)
+- 🤖 **Prompt Battle Participant**, AI Dev Fest 2026, DIU Computer & Programming Club
+- 💻 **Competitor**, ICPC Dhaka Regional 2026 (Team: The Codebreakers)
+- 🧩 **Programming Contestant**, DIU Code Trap
+- 🎓 **GPA 5.00 / 5.00** in both SSC (2020) and HSC (2022)
+
+**Certifications:** Python (Kaggle) · OOP in Java (Simplilearn) · Intro to Data Analysis · Data Analysis with R · Communication Hacks (10 Minute School) · GitHub Dev Days 2026
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=shihab-engineer&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=2c9aa0&icon_color=2c9aa0" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shihab-engineer&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=2c9aa0" alt="Top languages"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shihab-engineer&theme=tokyonight&hide_border=true&background=0f2027&ring=2c9aa0&fire=2c9aa0&currStreakLabel=2c9aa0" alt="Streak"/>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I am open to **internships, junior web development roles and collaboration** on web and design projects. Feel free to reach out.
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=netlify&logoColor=2C9AA0)](https://abdulla-al-amin-shihab.netlify.app/)
+[![Email Me](https://img.shields.io/badge/Email%20Me-2C9AA0?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullashihab580@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c9aa0,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="footer"/>
+
+</div>
